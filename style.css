@@ -1,0 +1,76 @@
+/* Reset ke dasar */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Container utama untuk card */
+.card{
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgb(0,0,0,0.1);
+    text-align: center;
+    max-width: 500px;
+}
+
+/* Styling Teks */
+.update-tag{
+    color: 5d5fef;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    display: block;
+}
+
+h1 {
+    font-size: 28px;
+    margin-block: 20px;
+    color: #1a1a1a;
+}
+
+p {
+    color: #5d5fef;
+    text-transform: uppercase;
+    font-size: 14px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+/* Styling Tombol */
+.btn{
+    background-color: #1a1c2e;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+}
+
+/* Styling List untuk list-materi.html */
+.list-container{
+    text-align: left;
+}
+
+.list-container h2{
+    color: #5d5fef;
+    font-size: 18px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+}
+
+ul, ol {
+    color: #444;
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
